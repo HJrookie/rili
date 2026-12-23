@@ -296,6 +296,7 @@ $glass: rgba(255, 255, 255, 0.75);
     flex: 1;
     position: relative;
     overflow: hidden;
+    padding-top: 4px;
   }
 
   .calendar-grid {
